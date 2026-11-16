@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fragen und Antworten zum Lehrpreis 2026: KI in der Lehrveranstaltung User Centered Software Interfaces.">
+  <title>Lehrpreis 2026 | KI | Fragen und Antworten</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Source+Sans+3:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      color-scheme: light;
+      --bg: #e6eddf;
+      --card: #fdfcfa;
+      --text: #2c2a28;
+      --muted: #6b6560;
+      --accent: #3d4f5f;
+      --border: #ddd8d0;
+      --link-hover: #1a2633;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 3rem 1.25rem;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Source Sans 3", system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(100%, 52rem);
+      margin: 0 auto;
+      padding: clamp(1.5rem, 5vw, 3.5rem);
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 6px rgba(44, 42, 40, 0.1),
+                  0 16px 40px rgba(44, 42, 40, 0.14);
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .photo {
+      flex: 0 0 auto;
+      width: 7.5rem;
+      height: 9rem;
+      object-fit: cover;
+      object-position: center top;
+      filter: grayscale(12%);
+    }
+
+    h1, h2 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin-bottom: 1.5rem;
+      font-size: clamp(2.2rem, 6vw, 3.25rem);
+    }
+
+    h2 {
+      margin-bottom: 1rem;
+      color: var(--accent);
+      font-size: 1.8rem;
+    }
+
+    .event-details {
+      display: grid;
+      gap: 0.3rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .event-details strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .context {
+      margin-bottom: 2.5rem;
+    }
+
+    .context ul {
+      padding-left: 1.25rem;
+    }
+
+    .context li + li {
+      margin-top: 0.35rem;
+    }
+
+    .context strong {
+      font-weight: 500;
+    }
+
+    .qa-section {
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .qa-section + .qa-section {
+      margin-top: 1.75rem;
+    }
+
+    .qa {
+      padding: 1rem 0;
+    }
+
+    .qa + .qa {
+      border-top: 1px solid rgba(221, 216, 208, 0.7);
+    }
+
+    .qa h3 {
+      margin-bottom: 0.4rem;
+      font-size: 1rem;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .qa p {
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 1rem 0.75rem;
+      }
+
+      .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+      }
+
+      .photo {
+        width: 6.5rem;
+        height: 8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="header-content">
+        <img class="photo" src="../res/ra.jpg" alt="Prof. Dr. Alexander Paul Rachmann" width="120" height="144">
+        <div>
+          <h1>Lehrpreis 2026 | KI | Fragen und Antworten</h1>
+          <div class="event-details">
+            <p><strong>Veranstaltung:</strong> User Centered Software Interfaces</p>
+            <p><strong>Lehrperson:</strong> Prof. Dr. Alexander Rachmann</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="context" aria-labelledby="kontext">
+      <h2 id="kontext">Kontext</h2>
+      <ul>
+        <li><strong>Titel der Lehrveranstaltung:</strong> User Centered Software Interfaces</li>
+        <li><strong>Studiengang und Fachbereich:</strong> Wirtschaftsingenieurwesen, Vertiefung Mensch-Technik-Interaktion; Fachbereich 09 Wirtschaftsingenieurwesen</li>
+        <li><strong>Studiensemester:</strong> 5. Semester (Regelstudienzeit)</li>
+        <li><strong>Anzahl der Studierenden:</strong> 8</li>
+        <li><strong>WiSe 2025/26 oder SoSe 2026:</strong> WiSe 2025/26</li>
+      </ul>
+    </section>
+
+    <section class="qa-section" aria-labelledby="lehrkonzept">
+      <h2 id="lehrkonzept">1. Lehrkonzept</h2>
+      <article class="qa">
+        <h3>Was zeichnet die KI-Nutzung in Ihrer Lehrveranstaltung aus? Bitte beschreiben Sie den lernförderlichen Einsatz von KI und die didaktische Einbettung.</h3>
+        <p>KI ist Lerngegenstand, Werkzeug und Forschungsobjekt. Rahmen: problembasiertes Lernen in drei Projekten.</p>
+      </article>
+      <article class="qa">
+        <h3>Zu welchen Ihrer Lernergebnisse/Lernziele trägt der Einsatz von KI besonders bei?</h3>
+        <p>Benutzungsschnittstellen für verschiedene Softwarearten gestalten und an Kriterien prüfen.</p>
+      </article>
+      <article class="qa">
+        <h3>Wie verbinden Sie den KI-Einsatz mit anderen Lernmaterialien oder Lehrszenarien?</h3>
+        <p>ISO 9241-110 als gemeinsamer Maßstab; echte Aufträge von Patinnen und Paten.</p>
+      </article>
+      <article class="qa">
+        <h3>Welche (KI-)Kompetenzen der Studierenden werden gefördert?</h3>
+        <p>Sprachmodelle erklären, über Prompts steuern, Chatbots gestalten, KI empirisch beurteilen.</p>
+      </article>
+    </section>
+
+    <section class="qa-section" aria-labelledby="lernzielerreichung">
+      <h2 id="lernzielerreichung">2. Lernzielerreichung</h2>
+      <article class="qa">
+        <h3>Wie trägt der Einsatz von KI dazu bei, dass die Studierenden die Lernziele/Lernergebnisse erreichen? Woran erkennen Sie das?</h3>
+        <p>Die Teams führen ihren Chatbot vor und begründen die Gestaltung. Alle acht haben bestanden.</p>
+      </article>
+      <article class="qa">
+        <h3>(Wie) Messen Sie, ob die KI-gestützte Lernaktivitäten dazu beitragen, die Lernziele zu erreichen?</h3>
+        <p>Über die Prüfungsleistungen: Notenschnitt 2,0. Eine gesonderte Evaluation gab es nicht.</p>
+      </article>
+      <article class="qa">
+        <h3>(Wie) Integrieren Sie KI in das Prüfungsformat und/oder die Prüfungsaufgabenstellungen?</h3>
+        <p>51 % Projektpräsentationen, 49 % Forschungsauftrag zu KI, z. B. Markenblindtest von Sprachmodellen.</p>
+      </article>
+    </section>
+
+    <section class="qa-section" aria-labelledby="studierendenorientierung">
+      <h2 id="studierendenorientierung">3. Studierendenorientierung</h2>
+      <article class="qa">
+        <h3>Wie ermöglichen Sie durch KI selbstgesteuertes Lernen der Studierenden? Woran erkennen Sie, dass Ihre Überlegungen aufgegangen sind?</h3>
+        <p>Studierende wählen Problem, Strategie, Technik und Auftrag. Die KI antwortet sofort. Alle acht haben ihren Forschungsauftrag vorgestellt.</p>
+      </article>
+      <article class="qa">
+        <h3>Bauen Sie in Ihrem Lehrkonzept gezielt die Chancen und Grenzen von KI ein, um Studierende zu einer reflektierten Nutzung zu befähigen?</h3>
+        <p>Wechsel zwischen KI-freien und KI-gestützten Räumen; Chatbot testen und Antworten bewerten.</p>
+      </article>
+    </section>
+
+    <section class="qa-section" aria-labelledby="studierendenbegleitung">
+      <h2 id="studierendenbegleitung">4. Studierendenbegleitung</h2>
+      <article class="qa">
+        <h3>Wie begleiten Sie Studierende in ihrem Lernprozess und stellen hierbei sicher, dass die Studierende die Grenzen von KI-Feedback verstehen und kritisch hinterfragen?</h3>
+        <p>Betreuungsangebot; Rückmeldung von Lehrperson, Patinnen und Paten und den anderen Teams. KI-Antworten prüfen die Studierenden selbst.</p>
+      </article>
+      <article class="qa">
+        <h3>Setzen Sie KI ein, um Studierenden eine individuelle Rückmeldung auf ihren Lernfortschritt zu geben?</h3>
+        <p>Nein. Rückmeldung geben Menschen.</p>
+      </article>
+      <article class="qa">
+        <h3>Wenn Sie ein KI-generiertes Feedback nutzen: wie ist das in den Lernprozess eingebunden und wie stellen sie die Qualität des Feedbacks sicher?</h3>
+        <p>Entfällt: Ich lese und bespreche jede Leistung selbst.</p>
+      </article>
+    </section>
+
+    <section class="qa-section" aria-labelledby="transfer">
+      <h2 id="transfer">5. Transfer und Reflexion</h2>
+      <article class="qa">
+        <h3>Inwieweit ist Ihr KI gestütztes Lehr-Lernmaterial adaptierbar für andere Veranstaltungen und andere Lehrende?</h3>
+        <p>Semesterstruktur in vier Projekten, offene Forschungsaufträge, Prinzip der KI-freien Räume.</p>
+      </article>
+      <article class="qa">
+        <h3>Wie reflektieren und/oder evaluieren Sie Ihren KI Einsatz in Lehren, Lernen und Prüfen?</h3>
+        <p>Eigene Forschung und Veröffentlichungen zu KI-freien Räumen.</p>
+      </article>
+      <article class="qa">
+        <h3>Inwiefern ist es Teil ihres Lehrkonzeptes, berufsrelevante KI-Anwendungen in Ihrer Veranstaltung zu integrieren?</h3>
+        <p>Mistral „La Plateforme“, Smart Glasses, Aufträge aus der Praxis.</p>
+      </article>
+      <article class="qa">
+        <h3>Wie kommunizieren Sie den Einsatz von KI gegenüber den Studierenden und wie reflektieren Sie mit ihnen darüber?</h3>
+        <p>Regeln, Semesterplan, Prüfung und Kriterien liegen ab der ersten Sitzung offen. Jedes Projekt endet mit einer gemeinsamen Reflexion.</p>
+      </article>
+    </section>
+
+    <section class="qa-section" aria-labelledby="lehrperson">
+      <h2 id="lehrperson">6. Lehrperson</h2>
+      <article class="qa">
+        <h3>Wie beschreiben Sie Ihre Rolle als Lehrperson und inwiefern verändert sich diese durch die Allgegenwärtigkeit der KI?</h3>
+        <p>Ich stelle Probleme, Maßstäbe und Quellen bereit. KI verstärkt diese Rolle.</p>
+      </article>
+      <article class="qa">
+        <h3>Worauf kommt es Ihnen im Umgang mit Studierenden an?</h3>
+        <p>Ich nehme Studierende als Gestalterinnen und Gestalter ernst.</p>
+      </article>
+      <article class="qa">
+        <h3>Auf welcher Grundlage entwickeln Sie Ihre Lehre weiter und inwiefern verändern Ihre bisherigen Erfahrungen mit KI-gestütztem Lehren, Lernen und Prüfen Ihre Weiterentwicklung?</h3>
+        <p>Constructive Alignment und eigene Forschung zu KI-freien Räumen. Meine Erfahrung: Studierende durchschauen KI am besten, wenn sie selbst eine bauen und sie danach untersuchen.</p>
+      </article>
+    </section>
+
+  </main>
+</body>
+</html>
